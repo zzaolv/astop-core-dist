@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zeaolv.astop",
+    "module": "core-sdk",
+    "version": "2.0.0-beta.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime-annotation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-sdk-2.0.0-beta.9.aar",
+          "url": "core-sdk-2.0.0-beta.9.aar",
+          "size": 8321693,
+          "sha512": "f8c4a81bf7982a9c63a76c45418f10786bce3633149cd78037ea6d569345985ec90e0b1e56e4af21a7ac4acf84a4dfe9770feab28d493a6e293bdf01f652bfb2",
+          "sha256": "e1fd75cefd96a6eaef228ccda728b51713333e42d61e02d2d727790d8e9d4aa9",
+          "sha1": "8daf8964aa54002066b242fe222814ce30a3c269",
+          "md5": "e3bf69651b7ef76cfd4b4e88ce557401"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.36.2"
+          }
+        },
+        {
+          "group": "org.lsposed.hiddenapibypass",
+          "module": "hiddenapibypass",
+          "version": {
+            "requires": "6.2"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.5.1"
+          }
+        },
+        {
+          "group": "io.github.libxposed",
+          "module": "service",
+          "version": {
+            "requires": "102.0.0"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime-annotation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-sdk-2.0.0-beta.9.aar",
+          "url": "core-sdk-2.0.0-beta.9.aar",
+          "size": 8321693,
+          "sha512": "f8c4a81bf7982a9c63a76c45418f10786bce3633149cd78037ea6d569345985ec90e0b1e56e4af21a7ac4acf84a4dfe9770feab28d493a6e293bdf01f652bfb2",
+          "sha256": "e1fd75cefd96a6eaef228ccda728b51713333e42d61e02d2d727790d8e9d4aa9",
+          "sha1": "8daf8964aa54002066b242fe222814ce30a3c269",
+          "md5": "e3bf69651b7ef76cfd4b4e88ce557401"
+        }
+      ]
+    }
+  ]
+}
