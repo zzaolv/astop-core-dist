@@ -19,3 +19,7 @@ dependencies {
 ```
 
 每个文件都带 `.sha256` / `.sha512` 校验和；建议用 Gradle 依赖校验固定 AAR 的 SHA-256。
+
+## 许可
+
+core-sdk 是闭源二进制，使用条件见 `LICENSE`。AStop-UI 的 Apache-2.0 许可不适用于它。
